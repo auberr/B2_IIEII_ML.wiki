@@ -6,3 +6,6 @@
 
 사용한 머신러닝(딥러닝) 모델
 [YOLOv5](https://github.com/ultralytics/yolov5)
+
+라벨링한 데이터를 학습한 컴퓨터
+[Colab notebooks](https://colab.research.google.com/)
